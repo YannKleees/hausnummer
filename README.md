@@ -2,7 +2,7 @@
 
 Berlin, Haus für Haus. Adresse eingeben und sehen, was offene Daten über ein Wohnhaus wissen: Lärm, Starkregen, Hitze, Luft, Miete, Bodenwert, Baujahr, Solarplatz, Bäume, Umgebung und Baupläne. Dazu ein 3D-Modell der echten Straße im echten Maßstab.
 
-**[Seite öffnen](https://yannkleees.github.io/hausnummer/)** · **[Film (96 Sekunden)](https://github.com/YannKleees/hausnummer/releases/download/einreichung/hausnummer-film.mp4)**
+**[Seite öffnen](https://yannkleees.github.io/hausnummer/)** · **[Film (96 Sekunden)](https://yannkleees.github.io/hausnummer/film.mp4)**
 
 ![Lärm an der Schönhauser Allee 141](bilder/laerm.jpg)
 
