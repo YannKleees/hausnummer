@@ -1,0 +1,13 @@
+<!-- @dsCard height=300 -->
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:var(--pappe);font-family:Geist,Inter,system-ui,sans-serif;position:relative;width:960px;height:300px;overflow:hidden}
+svg{position:absolute;left:0;top:0}.lampe{fill:var(--lampe)}.fest{fill:var(--tinte)}.regen{fill:var(--regen)}.laerm{fill:var(--laerm)}.stadt{fill:var(--stadt)}
+.t{position:absolute;left:24px;bottom:24px;max-width:440px}b{display:block;font-size:72px;line-height:.95;letter-spacing:-.05em;color:var(--tinte)}p{margin:12px 0 0;font-size:14px;color:var(--blei)}
+</style></head><body>
+<!-- blocks: lampe 240x300, tinte, regen, laerm, stadt as smaller houses
+     arrangement: a row of gabled plates of unequal height, like houses in a street, bleeding off the bottom edge
+     pattern: the gabled number plate, because the README says the plate is the logo and the only sharp shape
+     scales: sides are multiples of 48 (space-12), corners radius-plate -->
+<svg width="960" height="300" viewBox="0 0 960 300" aria-hidden="true">
+<path class="stadt" d="M496 300V166l48-20 48 20v134z"/><path class="lampe" d="M592 300V62l96-38 96 38v238z"/><path class="regen" d="M784 300V190l40-17 40 17v110z"/><path class="fest" d="M864 300V112l60-24 60 24v188z"/><path class="laerm" d="M640 300v-96l48-20 48 20v96z"/></svg>
+<div class="t"><b>Hausnummer</b><p>Berlin, Haus für Haus.</p></div></body></html>

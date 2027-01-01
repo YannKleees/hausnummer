@@ -1,0 +1,8 @@
+numpy
+pandas
+pyarrow
+shapely>=2.1
+rasterio
+pyproj
+requests
+duckdb

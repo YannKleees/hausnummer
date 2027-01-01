@@ -1,0 +1,10 @@
+raw
+skripte/basis/data
+skripte/regen/teile
+skripte/basis/teile
+skripte/*/site/data
+skripte/wasser/dgm/
+skripte/wasser/*.parquet
+__pycache__/
+*.wav
+film/neu/

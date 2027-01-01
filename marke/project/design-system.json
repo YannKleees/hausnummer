@@ -1,0 +1,131 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2027-01-01T09:35:39Z"
+ },
+ "title": "Hausnummer",
+ "namespace": "Hausnummer",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos",
+  "Plates",
+  "Posters"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "l",
+   "order": [
+    "hausnummer-hell.svg",
+    "hausnummer-gelb.svg",
+    "hausnummer-nacht.svg",
+    "schild.svg",
+    "app-symbol.svg"
+   ],
+   "files": {
+    "hausnummer-hell.svg": {
+     "name": "hausnummer-hell.svg",
+     "blob": "9f7e842f516803761488d187348e2a4d",
+     "size": 4838,
+     "type": "image/svg+xml"
+    },
+    "hausnummer-gelb.svg": {
+     "name": "hausnummer-gelb.svg",
+     "blob": "09661a084935945199c22293550e0333",
+     "size": 4838,
+     "type": "image/svg+xml"
+    },
+    "hausnummer-nacht.svg": {
+     "name": "hausnummer-nacht.svg",
+     "blob": "f1cdbc31abf6043a00e165ea2e5bca7a",
+     "size": 4838,
+     "type": "image/svg+xml"
+    },
+    "schild.svg": {
+     "name": "schild.svg",
+     "blob": "74942e28d73ef94fa25b1cacfd942f02",
+     "size": 448,
+     "type": "image/svg+xml"
+    },
+    "app-symbol.svg": {
+     "name": "app-symbol.svg",
+     "blob": "7c650a9263d09fb6bdf409909f58bf83",
+     "size": 505,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Plates": {
+   "name": "Plates",
+   "tile": "m",
+   "order": [
+    "schild-12.svg",
+    "schild-90.svg",
+    "schild-141.svg"
+   ],
+   "files": {
+    "schild-12.svg": {
+     "name": "schild-12.svg",
+     "blob": "5779a26ba982df2bfb5c27110042be3b",
+     "size": 831,
+     "type": "image/svg+xml"
+    },
+    "schild-90.svg": {
+     "name": "schild-90.svg",
+     "blob": "5a91dba2e0a484644286b0a31f4150dc",
+     "size": 1466,
+     "type": "image/svg+xml"
+    },
+    "schild-141.svg": {
+     "name": "schild-141.svg",
+     "blob": "c0de51747f704f48bec5d205f88eb8cf",
+     "size": 509,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Posters": {
+   "name": "Posters",
+   "tile": "l",
+   "order": [
+    "plakat.png",
+    "plakat-nacht.png",
+    "link.png"
+   ],
+   "files": {
+    "plakat.png": {
+     "name": "plakat.png",
+     "blob": "fb88210fb903eef9f51f1e1a346354b2",
+     "size": 996219,
+     "type": "image/png"
+    },
+    "plakat-nacht.png": {
+     "name": "plakat-nacht.png",
+     "blob": "8af243cb93fd6da668ccb8e6d743e597",
+     "size": 862833,
+     "type": "image/png"
+    },
+    "link.png": {
+     "name": "link.png",
+     "blob": "956cdb2870d5ace06c638b1e01c7cb27",
+     "size": 401861,
+     "type": "image/png"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Yann",
+  "at": "2027-01-01T09:35:39Z",
+  "via": "Claude",
+  "note": "First version of the brand"
+ }
+}
